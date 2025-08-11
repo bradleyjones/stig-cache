@@ -1,0 +1,495 @@
+name,upload_date,download_url
+​DoD CIO Memo - Migration to Microsoft Windows 10 Secure Host Baseline,2018-11-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_DoD_CIO_Memo_Migration_to_Windows_10_Secure_Host_Baseline.pdf
+2016-04-21 DoD CIO Memo - Use of Wearable Devices DoD Accredited Spaces with FAQ,2018-11-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/2016-04-21_DoD_CIO_Memo-Use_of_Wearable_Devices_DoD_Accredited_Spaces_with_FAQ.pdf
+"Active Directory Domain STIG - Ver 3, Rel 5",2024-09-13,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Active_Directory_Domain_V3R5_STIG.zip
+"Active Directory Forest STIG - Ver 3, Rel 2",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Active_Directory_Forest_V3R2_STIG.zip
+"Adobe Acrobat Professional DC Continuous Track STIG - Ver 2, Rel 1",2021-07-26,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Adobe_Acrobat_Pro_DC_Continuous_V2R1_STIG.zip
+"Adobe Acrobat Reader DC Continuous Track STIG - Ver 2, Rel 1",2021-07-26,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Adobe_Acrobat_Reader_DC_Continuous_V2R1_STIG.zip
+"Adobe Acrobat Reader DC Continuous Track STIG Benchmark - Ver 2, Rel 4",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Adobe_Acrobat_Reader_DC_Continuous_V2R4_STIG_SCAP_1-3_Benchmark.zip
+Akamai KSD Service IL2 ALG STIG Version 1​​​,2017-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Akamai_KSD_Service_IL2_ALG_V1R1_STIG.zip
+Akamai KSD Service IL2 NDM STIG Version 1​​​​,2017-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Akamai_KSD_Service_IL2_NDM_V1R1_STIG.zip
+Akamai KSD Service IL2 STIG Overview​​,2017-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Akamai_KSD_Service_IL2_V1R1_Overview.zip
+Akamai KSD Service IL2 STIG Ver 1 Release Memo​​​​,2017-10-09,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_Akamai_KSD_STIG_Ver1_Release_Memo.pdf
+"Anduril NixOS STIG - Ver 1, Rel 1",2024-11-19,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Anduril_NixOS_V1R1_STIG.zip
+Apache Server 2.4 Unix STIG,2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apache_Server_2-4_Unix_Y25M04_STIG.zip
+Apache Server 2.4 Windows STIG,2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apache_Server_2-4_Windows_Y25M04_STIG.zip
+"Apache Tomcat Application Server 9 STIG - Ver 3, Rel 2",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apache_Tomcat_Application_Server_9_V3R2_STIG.zip
+"Apple iOS/iPadOS 16 BYOAD STIG - Ver 1, Rel 1",2023-09-08,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_iOS-iPadOS_16_BYOAD_Y23M08_STIG.zip
+"Apple iOS/iPadOS 16 STIG - Ver 2, Rel 1",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_iOS-iPadOS_16_V2R1_STIG.zip
+Apple iOS/iPadOS 17 BYOAD STIG,2024-02-02,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_iOS-iPadOS_17_BYOAD_Y24M02_STIG.zip
+"Apple iOS/iPadOS 17 STIG - Ver 2, Rel 1",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_iOS-iPadOS_17_V2R1_STIG.zip
+"Apple iOS/iPadOS 18 STIG - Ver 1, Rel 4",2025-07-10,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_iOS-iPadOS_18_V1R4_STIG.zip
+"Apple macOS 14 (Sonoma) STIG - Ver 2, Rel 3",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_macOS_14_V2R3_STIG.zip
+"Apple macOS 15 (Sequoia) STIG - Ver 1, Rel 4",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_macOS_15_V1R4_STIG.zip
+"Application Layer Gateway SRG - Ver 2, Rel 2",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Application_Layer_Gateway_V2R2_SRG.zip
+"Application Programming Interface Draft SRG - Ver 1, Rel 0.1",2025-05-09,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_API_V1R0-1_IDraftSRG.zip
+Application Programming Interface Draft SRG Comment Matrix,2025-05-09,https://dl.dod.cyber.mil/wp-content/uploads/stigs/xls/U_API_SRG_Comment_Matrix.xlsx
+"Application Security and Development STIG - Ver 6, Rel 3",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_ASD_V6R3_STIG.zip
+"Application Server SRG - Ver 4, Rel 3",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Application_Server_V4R3_SRG.zip
+Arista MLS EOS 4.X STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Arista_MLS_EOS_4-X_Y25M07_STIG.zip
+"Authentication, Authorization, and Accounting Services (AAA) SRG - Ver 2, Rel 2",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_AAA_Services_V2R2_SRG.zip
+"AvePoint Compliance Guardian STIG - Ver 1, Rel 1",2023-03-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_AP_Compliance_Guardian_V1R1_STIG.zip
+"AvePoint DocAve 6 STIG - Ver 1, Rel 2",2022-08-24,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_AvePoint_DocAve_6_V1R2_STIG.zip
+Backbone Transport Services (BTS) Policy STIG Ver 3 Release Memo,2018-11-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_BTS_Policy_STIG_Ver3_memo_signed.pdf
+"BIND 9.x Draft STIG - Ver 3, Rel 0.1",2025-03-11,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_BIND_9-x_V3R0-1_IDraftSTIG.zip
+"BIND 9.x STIG - Ver 2, Rel 3",2024-05-02,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_BIND_9-x_V2R3_STIG.zip
+BIND 9.x V3 Draft STIG Comment Matrix,2025-03-11,https://dl.dod.cyber.mil/wp-content/uploads/stigs/xls/U_BIND-9-x_V3_Comment_Matrix.xlsx
+"BlackBerry CylancePROTECT Mobile for UEM STIG - Ver 1, Rel 2",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_BB_CylancePROTECT_Mobile_for_UEM_V1R2_STIG.zip
+"BlackBerry Enterprise Mobility Server (BEMS) 2.x STIG - Ver 1, Rel 3",2020-07-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_BEMS_2-x_V1R3_STIG.zip
+"BlackBerry Enterprise Mobility Server (BEMS) 3.x STIG - Ver 1, Rel 2",2023-07-20,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_BEMS_3-x_V1R2_STIG.zip
+"Blackberry UEM STIG - Ver 2, Rel 1",2021-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_BB_UEM_MDM_V2R1_STIG.zip
+"CA IDMS STIG - Ver 2, Rel 1",2024-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CA_IDMS_V2R1_STIG.zip
+"Canonical Ubuntu 20.04 LTS STIG - Ver 2, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CAN_Ubuntu_20-04_LTS_V2R3_STIG.zip
+"Canonical Ubuntu 20.04 LTS STIG for Ansible - Ver 1, Rel 11",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CAN_Ubuntu_20-04_LTS_V1R11_STIG_Ansible.zip
+"Canonical Ubuntu 20.04 LTS STIG SCAP Benchmark - Ver 2, Rel 4",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CAN_Ubuntu_20-04_LTS_V2R4_STIG_SCAP_1-3_Benchmark.zip
+"Canonical Ubuntu 22.04 LTS STIG - Ver 2, Rel 5",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CAN_Ubuntu_22-04_LTS_V2R5_STIG.zip
+"Canonical Ubuntu 22.04 LTS STIG for Ansible - Ver 2, Rel 5",2025-08-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CAN_Ubuntu_22-04_LTS_V2R5_STIG_Ansible.zip
+"Canonical Ubuntu 22.04 LTS STIG for Chef - Ver 2, Rel 5",2025-08-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CAN_Ubuntu_22-04_LTS_V2R5_STIG_Chef.zip
+"Canonical Ubuntu 22.04 LTS STIG SCAP Benchmark - Ver 2, Rel 4",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CAN_Ubuntu_22-04_LTS_V2R4_STIG_SCAP_1-3_Benchmark.zip
+"Canonical Ubuntu 24.04 LTS STIG - Ver 1, Rel 2",2025-02-21,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CAN_Ubuntu_24-04_LTS_V1R2_STIG.zip
+CCI List,2025-01-27,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CCI_List.zip
+"Central Log Server SRG - Ver 3, Rel 2",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Central_Log_Server_V3R2_SRG.zip
+Cisco ASA STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_ASA_Y25M07_STIG.zip
+Cisco IOS Router STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_IOS_Router_Y25M07_STIG.zip
+Cisco IOS Switch STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_IOS_Switch_Y25M07_STIG.zip
+"Cisco IOS XE Router NDM RTR STIG for Ansible - Ver 2, Rel 3",2021-10-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_IOS_XE_Router_NDM_RTR_V2R3_STIG_Ansible.zip
+"Cisco IOS XE Router NDM STIG Benchmark - Ver 3, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_IOS-XE_Router_NDM_V3R3_STIG_SCAP_1-3_Benchmark.zip
+"Cisco IOS XE Router RTR STIG Benchmark - Ver 3, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_IOS-XE_Router_RTR_V3R3_STIG_SCAP_1-3_Benchmark.zip
+Cisco IOS XE Router STIG,2025-08-07,https://s3.us-gov-west-1.amazonaws.com/dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_IOS-XE_Router_Y25M07_STIG.zip
+Cisco IOS XE Switch STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_IOS-XE_Switch_Y25M07_STIG.zip
+Cisco IOS XR Router STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_IOS-XR_Router_Y25M07_STIG.zip
+Cisco ISE STIG,2024-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_ISE_Y24M10_STIG.zip
+Cisco NX OS Switch STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_NX-OS_Switch_Y25M07_STIG.zip
+Citrix Virtual Apps and Desktops (VAD) 7.x STIG,2022-01-24,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Citrix_VAD_7-x_Y22M01_STIG.zip
+Citrix XenDesktop 7.x STIG,2020-04-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Citrix_XenDesktop_7-x_Y20M04_STIG.zip
+Cloud Service Providers in FedRAMP Process,2023-08-04,https://marketplace.fedramp.gov/products
+"CloudLinux AlmaLinux OS 9 STIG - Ver 1, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CL_AlmaLinux_OS_9_V1R3_STIG.zip
+Compilation - SRG-STIG Library (UNCLASS),2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SRG-STIG_Library_July_2025.zip
+Compilation - SRG-STIG Library - READ ME,2024-08-08,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_STIG_Library-zip_Readme_V2R1.pdf
+"Container Platform SRG - Ver 2, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Container_Platform_V2R3_SRG.zip
+"Crunchy Data Postgres 16 STIG - Ver 1, Rel 1",2024-06-20,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CD_Postgres_16_V1R1_STIG.zip
+"Crunchy Data PostgreSQL STIG - Ver 3, Rel 1",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CD_PGSQL_V3R1_STIG.zip
+"Database SRG - Ver 4, Rel 3",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Database_V4R3_SRG.zip
+Dell OS10 Switch STIG,2024-12-18,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Dell_OS10_Switch_Y24M12_STIG.zip
+"DoD Annex for Application Software Extended Package for Web Browsers - Ver 1, Rel 1",2019-03-10,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_DoD_Browser_Annex_for_AppSoftware_Extended_Package_V1R1.pdf
+"DoD Annex for MDM Protection Profile V4.0 - Ver 1, Rel 3",2021-01-29,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_DoD_Annex_for_MDM_PP_Server_V4-0_V1R3.pdf
+"DOD Annex for Mobile Device Fundamentals Protection Profile V3.3 - Ver 1, Rel 2",2024-04-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_DOD_Annex_for_MDF_PP_V3-3_V1R2.pdf
+"DoD Annex for PP - Module for MDM Agents V1.0 - Ver 1, Rel 3",2021-01-29,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_DoD_Annex_for_PP-Module_for_MDM_Agents_V1-0_V1R3.pdf
+"Domain Name System (DNS) SRG - Ver 4, Rel 1",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Domain_Name_System_V4R1_SRG.zip
+"Dragos Platform 2.x STIG - Ver 1, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Dragos_Platform_2-x_V1R3_STIG.zip
+"Enterprise Voice, Video, and Messaging SRG",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_EVVM_Y25M07_SRG.zip
+"EnterpriseDB Postgres Advanced Server (EPAS) STIG - Ver 2, Rel 1",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_EPAS_V2R1_STIG.zip
+F5 BIG-IP TMOS STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_F5_BIG-IP_TMOS_Y25M07_STIG.zip
+"Firewall SRG - Ver 3, Rel 2",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Firewall_V3R2_SRG.zip
+Forescout STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_FS_Y25M07_STIG.zip
+Fortinet FortiGate Firewall STIG,2023-07-20,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_FN_FortiGate_Firewall_Y23M07_STIG.zip
+"General Purpose Operating System SRG - Ver 3, Rel 2",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_GPOS_V3R2_SRG.zip
+Google Android 13 BYOAD STIG,2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Google_Android_13_BYOAD_Y24M04_STIG.zip
+Google Android 13 STIG,2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Google_Android_13_Y25M01_STIG.zip
+Google Android 14 BYOAD STIG,2024-03-11,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Google_Android_14_BYOAD_Y24M03_STIG.zip
+Google Android 14 STIG,2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Google_Android_14_Y25M01_STIG.zip
+Google Android 15 STIG,2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Google_Android_15_Y25M01_STIG.zip
+"Google Chrome STIG - Ver 2, Rel 11",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Google_Chrome_V2R11_STIG.zip
+"Google Chrome STIG Benchmark - Ver 2, Rel 11",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Google_Chrome_V2R11_STIG_SCAP_1-3_Benchmark.zip
+Group Policy Objects (GPOs) - July 2025,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_STIG_GPO_Package_July_2025.zip
+Honeywell Android 13 STIG,2025-05-09,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_HW_Android_13_Y25M04_STIG.zip
+How to Create and SRG-STIG ID Mapping Spreadsheet,2021-02-03,https://dl.dod.cyber.mil/wp-content/uploads/stigs/doc/U_How_to_Create_an_SRG-STIG_ID_Mapping_Spreadsheet.docx
+HP FlexFabric Switch STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_HP_FlexFabric_Switch_Y25M07_STIG.zip
+"HPE 3PAR StoreServ 3.2.x STIG - Ver 2, Rel 1",2022-01-25,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_HPE_3PAR_StoreServ_3-2-x_V2R1_STIG.zip
+HPE 3PAR StoreServ OS STIG,2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_HPE_3PAR_StoreServ_OS_Y24M07_STIG.zip
+HPE Aruba Networking AOS STIG,2024-11-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_HPE_Aruba_Networking_AOS_Y24M10_STIG.zip
+HPE Nimble Storage Array STIG,2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_HPE_Nimble_Storage_Array_V2R1_STIG.zip
+"HYCU Protégé STIG - Ver 1, Rel 1",2024-11-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_HYCU_Protege_V1R1_STIG.zip
+"IBM AIX 7.x STIG - Ver 3, Rel 1",2024-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_AIX_7-x_V3R1_STIG.zip
+"IBM DataPower NDM STIG - Ver 1, Rel 2​",2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_DataPower_NDM_V1R2_STIG.zip
+IBM DataPower STIG ALG STIG Ver 1,2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_DataPower_ALG_V1R1_STIG.zip
+"IBM DataPower STIG Overview, Ver 1",2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_DataPower_V1R1_Overview.zip
+IBM DataPower STIG Ver 1 Release Memo,2018-11-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_IBM_DataPower_STIG_Ver1_memo_signed.pdf
+"IBM DB2 V10.5 STIG - Ver 2, Rel 1",2023-07-20,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_DB2_V10-5_LUW_V2R1_STIG.zip
+"IBM Hardware Management Console (HMC) STIG - Ver 2, Rel 1",2024-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_HMC_V2R1_STIG.zip
+"IBM MaaS360 with Watson v10-x MDM STIG - Ver1, Rel 2",2019-08-15,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_MaaS360_with_Watson_v10-x_MDM_V1R2_STIG.zip
+IBM MaaS360 with Watson v10-x MDM STIG Ver 1 Release memo,2019-03-12,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_IBM_MaaS360_with_Watson_v10-x_STIG_Memo.pdf
+"IBM WebSphere Liberty Server STIG - Ver 2, Rel 2",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_WebSphere_Liberty_Server_V2R2_STIG.zip
+IBM WebSphere Traditional V9.x STIG Version 1,2019-06-26,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_WebSphere_Traditional_V9-x_V1R1_STIG.zip
+IBM WebSphere Traditional V9.x STIG Version 1 Release Memo,2019-06-26,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_IBM_Websphere_Traditional_V9-x_STIG_V1__Release_Memo_signed.pdf
+IBM z/OS STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_zOS_Y25M07_STIG.zip
+"IBM zSecure Suite STIG - Ver 1, Rel 3",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_zSecure_Suite_V1R3_STIG.zip
+"IBM zVM Using CA VMSecure STIG - Ver 2, Rel 2",2022-10-21,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_zVM_Using_CA_VMSecure_V2R2_STIG.zip
+"Infoblox 7.x DNS STIG - Ver 2, Rel 1",2021-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Infoblox_7-x_DNS_V2R1_STIG.zip
+"Infoblox 8.x DNS STIG - Ver 1, Rel 2",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IB_8-x_DNS_V1R2_STIG.zip
+Interim Guidance for the Use of Canonical Names (CNAME) in Cloud Computing,2018-11-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/doc/U_CNAME_for_DNS.docx
+"Intrusion Detection and Prevention System Technology SRG - Ver 3, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IDPS_V3R3_SRG.zip
+Intune Policy - July 2025,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Intune_Policy_Package_July_2025.zip
+"ISEC7 Sphere STIG - Ver 3, Rel 1",2024-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_ISEC7_Sphere_V3R1_STIG.zip
+Ivanti Connect Secure STIG,2024-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Ivanti_Connect_Secure_Y24M10_STIG.zip
+"Ivanti EPMM Server STIG - Ver 3, Rel 1",2024-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Ivanti_EPMM_Server_V3R1_STIG.zip
+Ivanti Sentry 9.x STIG,2024-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Ivanti_Sentry_9-x_Y24M10_STIG.zip
+"Jamf Pro v10.x EMM STIG - Ver 3, Rel 1",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Jamf_Pro_v10-x_EMM_V3R1_STIG.zip
+"JBoss Enterprise Application Platform 6.3 STIG - Ver 2, Rel 6",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_JBoss_EAP_6-3_V2R6_STIG.zip
+Juniper EX Series Switches STIG,2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Juniper_EX_Switches_Y25M04_STIG.zip
+Juniper Router STIG,2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Juniper_Router_Y25M01_STIG.zip
+Juniper SRX Services Gateway STIG,2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Juniper_SRX_SG_Y25M01_STIG.zip
+"Juniper SRX SG STIG for Ansible - Ver 1, Rel 1",2020-11-19,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Juniper_SRX_SG_V1R1_STIG_Ansible.zip
+"Kubernetes STIG - Ver 2, Rel 4",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Kubernetes_V2R4_STIG.zip
+"Kubernetes STIG SCAP Benchmark - Ver 2, Rel 3",2025-04-08,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Kubernetes_V2R3_STIG_SCAP_1-3_Benchmark.zip
+"Layer 2 Switch SRG - Ver 3, Rel 2",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Layer_2_Switch_V3R2_SRG.zip
+"Mainframe Product SRG - Ver 3, Rel 3",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Mainframe_Product_V3R3_SRG.zip
+"MariaDB Enterprise 10.x STIG - Ver 2, Rel 3",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MariaDB_Enterprise_10-x_V2R3_STIG.zip
+"MarkLogic Server v9 STIG - Ver 3, Rel 2",2024-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MarkLogic_Server_v9_V3R2_STIG.zip
+"Microsoft .Net Framework Security Checklist - Ver 1, Rel 3",2016-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_Microsoft_DotNet_V1R3_Checklist.pdf
+"Microsoft Access 2016 STIG - Ver 1, Rel 1",2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Microsoft_Access_2016_V1R1_STIG.zip
+"Microsoft Azure SQL Database STIG - Ver 2, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Azure_SQL_DB_V2R3_STIG.zip
+"Microsoft Defender Antivirus STIG - Ver 2, Rel 4",2022-05-25,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Defender_Antivirus_V2R4_STIG.zip
+"Microsoft Defender Antivirus STIG Benchmark - Ver 2, Rel 5",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Defender_Antivirus_V2R5_STIG_SCAP_1-2_Benchmark.zip
+"Microsoft Defender for Endpoint Draft STIG - Ver 1, Rel 0.1",2025-03-26,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Defender_Endpoint_V1R0-1_IDraftSTIG.zip
+Microsoft Defender for Endpoint Draft STIG Comment Matrix,2025-03-26,https://dl.dod.cyber.mil/wp-content/uploads/stigs/xls/U_MS_Defender_Endpoint_Comment_Matrix.xlsx
+"Microsoft DotNet Framework 4.0 STIG - Ver 2, Rel 7",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_DotNet_Framework_4-0_V2R7_STIG.zip
+"Microsoft DotNet Framework 4.0 STIG SCAP Benchmark - Ver 2, Rel 7",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_DotNet_Framework_4-0_V2R7_STIG_SCAP_1-3_Benchmark.zip
+"Microsoft Edge STIG - Ver 2, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Edge_V2R3_STIG.zip
+"Microsoft Edge STIG Benchmark - Ver 2, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Edge_V2R3_STIG_SCAP_1-3_Benchmark.zip
+"Microsoft Entra ID STIG – Ver 1, Rel 1",2025-04-02,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Entra_ID_V1R1_STIG.zip
+"Microsoft Excel 2016 STIG - Ver 2, Rel 1​",2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Excel_2016_V2R1_STIG.zip
+Microsoft Exchange 2016 STIG,2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Exchange_2016_Y25M01_STIG.zip
+Microsoft Exchange 2019 STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Exchange_2019_Y25M07_STIG.zip
+Microsoft IIS 10.0 STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_IIS_10-0_Y25M07_STIG.zip
+"Microsoft Internet Explorer 11 STIG - Ver 2, Rel 5",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_IE11_V2R5_STIG.zip
+"Microsoft Internet Explorer 11 STIG Benchmark - Ver 2, Rel 6",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_IE11_V2R6_STIG_SCAP_1-2_Benchmark.zip
+Microsoft Intune (Desktop & Mobile) STIG,2025-05-09,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Intune_Desktop_Mobile_Y25M04_STIG.zip
+"Microsoft Office 365 ProPlus STIG - Ver 3, Rel 3",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Office_365_ProPlus_V3R3_STIG.zip
+"Microsoft Office 365 ProPlus STIG SCAP Benchmark - Ver 3, Rel 5",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Office_365_ProPlus_V3R5_STIG_SCAP_1-3_Benchmark.zip
+"Microsoft Office System 2016 STIG - Ver 2, Rel 4",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Office_System_2016_V2R4_STIG.zip
+"Microsoft OneDrive STIG - Ver 2, Rel 3",2023-07-20,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_OneDrive_V2R3_STIG.zip
+"Microsoft OneNote 2016 STIG - Ver 1, Rel 2",2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Microsoft_OneNote_2016_V1R2_STIG.zip
+"Microsoft Outlook 2016 STIG - Ver 2, Rel 3",2022-04-19,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Outlook_2016_V2R3_STIG.zip
+"Microsoft PowerPoint 2016 STIG - Ver 1, Rel 1",2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Microsoft_PowerPoint_2016_V1R1_STIG.zip
+"Microsoft Project 2016 STIG - Ver 1, Rel 1",2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Microsoft_Project_2016_V1R1_STIG.zip
+"Microsoft Publisher 2016 STIG - Ver 1, Rel 3",2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Publisher_2016_V1R3_STIG.zip
+"Microsoft Skype for Business 2016 STIG - Ver 1, Rel 1",2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Microsoft_Skype_for_Business_2016_V1R1_STIG.zip
+Microsoft SQL Server 2016 STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_SQL_Server_2016_Y25M07_STIG.zip
+Microsoft SQL Server 2022 STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_SQL_Server_2022_Y25M06_STIG.zip
+"Microsoft Visio 2016 STIG - Ver 1, Rel 1",2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Microsoft_Visio_2016_V1R1_STIG.zip
+"Microsoft Windows 10 STIG - Ver 3, Rel 4",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_10_V3R4_STIG.zip
+"Microsoft Windows 10 STIG SCAP Benchmark - Ver 3, Rel 5",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_10_V3R5_STIG_SCAP_1-3_Benchmark.zip
+"Microsoft Windows 11 STIG - Ver 2, Rel 4",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_11_V2R4_STIG.zip
+"Microsoft Windows 11 STIG for Chef - Ver 1, Rel 3",2023-08-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_11_V1R3_STIG_Chef.zip
+"Microsoft Windows 11 STIG SCAP Benchmark - Ver 2, Rel 5",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_11_V2R5_STIG_SCAP_1-3_Benchmark.zip
+"Microsoft Windows Defender Firewall with Advanced Security STIG - Ver 2, Rel 2",2023-10-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Defender_Firewall_V2R2_STIG.zip
+"Microsoft Windows Defender Firewall with Advanced Security STIG Benchmark - Ver 2, Rel 3",2023-10-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Defender_Firewall_V2R3_STIG_SCAP_1-2_Benchmark.zip
+Microsoft Windows Lifecycle Support,2019-03-09,https://support.microsoft.com/en-us/help/13853/windows-lifecycle-fact-sheet
+Microsoft Windows Lifecycle Support Information​​,2019-03-09,https://dl.dod.cyber.mil/wp-content/uploads/stigs/doc/U_Windows_10_Lifecycle_Support-2018-09-25.docx
+"Microsoft Windows PAW STIG - Ver 3, Rel 2",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_PAW_V3R2_STIG.zip
+"Microsoft Windows Server 2016 STIG for PowerShell DSC - Ver 1, Rel 3",2020-06-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Server_2016_V1R3_STIG_PowerShell_DSC.zip
+"Microsoft Windows Server 2019 STIG - Ver 3, Rel 5",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Server_2019_V3R5_STIG.zip
+"Microsoft Windows Server 2019 STIG for Chef - Ver 1, Rel 2",2020-06-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Server_2019_V1R2_STIG_Chef.zip
+"Microsoft Windows Server 2019 STIG SCAP Benchmark – Ver 3, Rel 5",2025-08-07,https://s3.us-gov-west-1.amazonaws.com/dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Server_2019_V3R5_STIG_SCAP_1-3_Benchmark.zip
+"Microsoft Windows Server 2022 STIG - Ver 2, Rel 5",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Server_2022_V2R5_STIG.zip
+"Microsoft Windows Server 2022 STIG for Chef - Ver 1, Rel 1",2023-02-03,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Server_2022_V1R1_STIG_Chef.zip
+"Microsoft Windows Server 2022 STIG SCAP Benchmark - Ver 2, Rel 5",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Server_2022_V2R5_STIG_SCAP_1-3_Benchmark.zip
+"Microsoft Windows Server DNS STIG - Ver 2, Rel 3",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Server_DNS_V2R3_STIG.zip
+"Microsoft Word 2016 STIG - Ver 1, Rel 1",2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Microsoft_Word_2016_V1R1_STIG.zip
+"Mirantis Kubernetes Engine STIG - Ver 2, Rel 1",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Mirantis_Kubernetes_Engine_V2R1_STIG.zip
+MobileIron Core v10.x MDM STIG Ver 1 Rel 1,2019-06-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MobileIron_Core_v10-x_MDM_V1R1_STIG.zip
+"MongoDB 7.x STIG - Ver 1, Rel 1",2024-10-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MongoDB_Enterprise_Advanced_7-x_V1R1_STIG.zip
+Motorola Solutions Android 13 STIG,2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MOT_Solutions_Android_13_Y25M03_STIG.zip
+"Mozilla Firefox for Linux STIG SCAP Benchmark - Ver 6, Rel 5",2025-04-08,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MOZ_Firefox_Linux_V6R5_STIG_SCAP_1-3_Benchmark.zip
+"Mozilla Firefox for Windows STIG SCAP Benchmark - Ver 6, Rel 6",2025-04-08,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MOZ_Firefox_Windows_V6R6_STIG_SCAP_1-3_Benchmark.zip
+"Mozilla Firefox STIG - Ver 6, Rel 6",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MOZ_Firefox_V6R6_STIG.zip
+"NetApp ONTAP DSC 9.x STIG - Ver 2, Rel 2",2024-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_NetApp_ONTAP_DSC_9-x_V2R2_STIG.zip
+"Network Device Management SRG - Ver 5, Rel 3",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_NDM_V5R3_SRG.zip
+"Network Infrastructure Policy STIG - Ver 10, Rel 7",2024-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Network_Infrastructure_Policy_V10R7_STIG.zip
+Network Management Security Guidance At-a-Glance​,2019-03-09,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_Network_Management_Security_Guidance_At-a-Glance_V9R1.pdf
+Network WLAN STIG,2023-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Network_WLAN_Y23M10_STIG.zip
+NIAP Approved Protection Profiles,2022-02-15,https://www.niap-ccevs.org/Profile/PP.cfm
+"Okta IDaaS STIG - Ver 1, Rel 1",2025-05-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Okta_IDaaS_V1R1_STIG.zip
+"Oracle Database 12c STIG - Ver 3, Rel 5",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_Database_12c_V3R5_STIG.zip
+"Oracle Database 19c STIG - Ver 1, Rel 2",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_Database_19c_V1R2_STIG.zip
+"Oracle Linux 7 STIG - Ver 3, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_Linux_7_V3R3_STIG.zip
+"Oracle Linux 7 STIG Benchmark - Ver 3, Rel 1",2024-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_Linux_7_V3R1_STIG_SCAP_1-3_Benchmark.zip
+"Oracle Linux 8 STIG - Ver 2, Rel 5",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_Linux_8_V2R5_STIG.zip
+"Oracle Linux 8 STIG for Ansible - Ver 2, Rel 5",2025-08-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_Linux_8_V2R5_STIG_Ansible.zip
+"Oracle Linux 8 STIG SCAP Benchmark - Ver 2, Rel 5",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_Linux_8_V2R5_STIG_SCAP_1-3_Benchmark.zip
+"Oracle Linux 9 STIG - Ver 1, Rel 2",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_Linux_9_V1R2_STIG.zip
+"Oracle MySQL 8.0 STIG - Ver 2, Rel 2",2024-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_MySQL_8-0_V2R2_STIG.zip
+"Palo Alto Networks Prisma Cloud Compute STIG - Ver 2, Rel 2",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_PAN_Prisma_Cloud_Compute_V2R2_STIG.zip
+Palo Alto Networks STIG,2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_PAN_Y25M04_STIG.zip
+"Palo Alto Networks STIG for Ansible - Ver 1, Rel 4",2022-01-04,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Palo_Alto_Networks_V1R4_STIG_Ansible.zip
+Q3 Release Summary,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/July+2025+STIGs+to+Be+Released.pdf
+"Rancher Government Solutions Multi-Cluster Manager STIG - Ver 2, Rel 1",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RGS_MCM_V2R1_STIG.zip
+"Rancher Government Solutions RKE2 STIG - Ver 2, Rel 3",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RGS_RKE2_V2R3_STIG.zip
+Red Hat Ansible Automation Controller STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RH_Ansible_Automation_Controller_Y25M07_STIG.zip
+"Red Hat Enterprise Linux 8 STIG - Ver 2, Rel 4",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RHEL_8_V2R4_STIG.zip
+"Red Hat Enterprise Linux 8 STIG for Ansible - Ver 2, Rel 4",2025-08-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RHEL_8_V2R4_STIG_Ansible.zip
+"Red Hat Enterprise Linux 8 STIG for Chef - Ver 1, Rel 13",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RHEL_8_V1R13_STIG_Chef.zip
+"Red Hat Enterprise Linux 8 STIG SCAP Benchmark - Ver 2, Rel 4",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RHEL_8_V2R4_STIG_SCAP_1-3_Benchmark.zip
+"Red Hat Enterprise Linux 9 STIG - Ver 2, Rel 5",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RHEL_9_V2R5_STIG.zip
+"Red Hat Enterprise Linux 9 STIG for Ansible- Ver 2, Rel 5",2025-08-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RHEL_9_V2R5_STIG_Ansible.zip
+"Red Hat Enterprise Linux 9 STIG for Chef - Ver 2, Rel 5",2025-08-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RHEL_9_V2R5_STIG_Chef.zip
+"Red Hat Enterprise Linux 9 STIG SCAP Benchmark - Ver 2, Rel 5",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RHEL_9_V2R5_STIG_SCAP_1-3_Benchmark.zip
+"Red Hat OpenShift Container Platform 4.x STIG - Ver 2, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RH_OpenShift_Container_Platform_4-x_V2R3_STIG.zip
+"Redis Enterprise 6.x STIG - Ver 2, Rel 2",2024-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Redis_Enterprise_6-x_V2R2_STIG.zip
+Releasable (REL) Local Area Network (LAN) STIG Ver 2 Release Memo,2019-03-11,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_REL_LAN_STIG_Ver2_Release_Memo.pdf
+Rev. 4 Sunset - Apache Server 2.4 Unix STIG,2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apache_Server_2-4_Unix_Y24M04_STIG.zip
+Rev. 4 Sunset - Apache Server 2.4 Windows STIG,2023-01-13,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apache_Server_2-4_Windows_Y23M01_STIG.zip
+"Rev. 4 Sunset - Apache Tomcat Application Server 9 STIG - Ver 2, Rel 7",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apache_Tomcat_Application_Server_9_V2R7_STIG.zip
+"Rev. 4 Sunset - Apple iOS/iPadOS 16 STIG - Ver 1, Rel 3",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_iOS-iPadOS_16_V1R3_STIG.zip
+"Rev. 4 Sunset - Apple iOS/iPadOS 17 STIG - Ver 1, Rel 1",2023-10-16,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_iOS-iPadOS_17_V1R1_STIG.zip
+"Rev. 4 Sunset - Apple macOS 14 (Sonoma) STIG - Ver 1, Rel 2",2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_macOS_14_V1R2_STIG.zip
+"Rev. 4 Sunset - Application Layer Gateway (ALG) SRG - Ver 1, Rel 2",2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Application_Layer_Gateway_V1R2_SRG.zip
+"Rev. 4 Sunset - Application Security and Development STIG - Ver 5, Rel 3",2023-07-20,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_ASD_V5R3_STIG.zip
+"Rev. 4 Sunset - Application Server SRG - Ver 3, Rel 4",2023-07-20,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Application_Server_V3R4_SRG.zip
+Rev. 4 Sunset - Arista MLS EOS 4.2x STIG,2023-02-14,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Arista_MLS_EOS_4-2x_Y23M02_STIG.zip
+"Rev. 4 Sunset - Authentication, Authorization, and Accounting Services (AAA) SRG - Ver 1, Rel 2",2020-01-16,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_AAA_Services_V1R2_SRG.zip
+"Rev. 4 Sunset - Canonical Ubuntu 22.04 LTS STIG - Ver 1, Rel 1",2024-04-03,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CAN_Ubuntu_22-04_LTS_V1R1_STIG.zip
+"Rev. 4 Sunset - Central Log Server SRG - Ver 2, Rel 2",2022-10-21,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Central_Log_Server_V2R2_SRG.zip
+Rev. 4 Sunset - Cisco ASA STIG,2023-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_ASA_Y23M10_STIG.zip
+Rev. 4 Sunset - Cisco IOS Router STIG,2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_IOS_Router_Y24M01_STIG.zip
+Rev. 4 Sunset - Cisco IOS Switch STIG,2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_IOS_Switch_Y24M04_STIG.zip
+Rev. 4 Sunset - Cisco IOS XE Router STIG,2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_IOS-XE_Router_Y24M01_STIG.zip
+Rev. 4 Sunset - Cisco IOS XE Switch STIG,2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_IOS-XE_Switch_Y24M04_STIG.zip
+Rev. 4 Sunset - Cisco IOS XR Router STIG,2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_IOS-XR_Router_Y24M01_STIG.zip
+Rev. 4 Sunset - Cisco ISE STIG,2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_ISE_Y24M01_STIG.zip
+Rev. 4 Sunset - Cisco NX OS Switch STIG,2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_NX-OS_Switch_Y24M04_STIG.zip
+"Rev. 4 Sunset - Container Platform SRG - Ver 1, Rel 5",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Container_Platform_V1R5_SRG.zip
+"Rev. 4 Sunset - Crunchy Data PostgreSQL STIG - Ver 2, Rel 2",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CD_PGSQL_V2R2_STIG.zip
+"Rev. 4 Sunset - Database SRG - Ver 3, Rel 4",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Database_V3R4_SRG.zip
+"Rev. 4 Sunset - Domain Name System SRG - Ver 3, Rel 2",2025-03-21,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Domain_Name_System_V3R2_SRG.zip
+"Rev. 4 Sunset - EnterpriseDB Postgres Advanced Server (EPAS) STIG - Ver 1, Rel 1",2024-01-11,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_EPAS_V1R1_STIG.zip
+"Rev. 4 Sunset - Firewall SRG - Ver 2, Rel 3",2022-10-21,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Firewall_V2R3_SRG.zip
+Rev. 4 Sunset - Forescout STIG,2023-07-20,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_FS_Y23M07_STIG.zip
+"Rev. 4 Sunset - General Purpose Operating System SRG - Ver 2, Rel 7",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_GPOS_V2R7_SRG.zip
+"Rev. 4 Sunset - Google Android 13 STIG - Ver 1, Rel 1",2022-11-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Google_Android_13_V1R1_STIG.zip
+Rev. 4 Sunset - Google Android 14 STIG,2023-10-12,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Google_Android_14_Y23M10_STIG.zip
+Rev. 4 Sunset - HPE 3PAR StoreServ OS STIG,2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_HPE_3PAR_StoreServ_OS_Y24M01_STIG.zip
+"Rev. 4 Sunset - HPE Nimble Storage Array STIG - Ver 1, Rel 2",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_HPE_Nimble_Storage_Array_V1R2_STIG.zip
+Rev. 4 Sunset - IBM Hardware Management Console (HMC) STIG,2023-04-24,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_HMC_Y23M04_STIG.zip
+Rev. 4 Sunset - IBM z/OS STIG,2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_zOS_Y24M04_STIG.zip
+"Rev. 4 Sunset - Intrusion Detection and Prevention System SRG - Ver 2, Rel 6",2020-07-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IDPS_V2R6_SRG.zip
+Rev. 4 Sunset - Ivanti Connect Secure STIG,2023-11-16,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Ivanti_Connect_Secure_Y23M11_STIG.zip
+"Rev. 4 Sunset - Ivanti MobileIron Core MDM Server STIG - Ver 1, Rel 1",2021-12-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Ivanti_MI_Core_MDM_Server_V1R1_STIG.zip
+"Rev. 4 Sunset - Ivanti MobileIron Sentry 9.x STIG - Ver 1, Rel 1",2021-10-26,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Ivanti_MI_Sentry_9-x_STIG.zip
+"Rev. 4 Sunset - Jamf Pro v10.x EMM STIG - Ver 2, Rel 1",2023-07-20,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Jamf_Pro_v10-x_EMM_V2R1_STIG.zip
+Rev. 4 Sunset - Juniper EX Series Switches STIG,2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Juniper_EX_Switches_Y24M01_STIG.zip
+Rev. 4 Sunset - Juniper Router STIG,2023-05-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Juniper_Router_Y23M06_STIG.zip
+Rev. 4 Sunset - Juniper SRX Services Gateway STIG,2022-10-21,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Juniper_SRX_SG_Y22M10_STIG.zip
+"Rev. 4 Sunset - Kubernetes STIG - Ver 1, Rel 11",2023-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Kubernetes_V1R11_STIG.zip
+"Rev. 4 Sunset - Layer 2 Switch SRG - Ver 2, Rel 1",2021-05-21,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Layer_2_Switch_V2R1_SRG.zip
+"Rev. 4 Sunset - Mainframe Product SRG - Ver 2, Rel 1",2022-10-21,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Mainframe_Product_V2R1_SRG.zip
+"Rev. 4 Sunset - MariaDB Enterprise 10.x STIG - Ver 1, Rel 3",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MariaDB_Enterprise_10-x_V1R3_STIG.zip
+"Rev. 4 Sunset - MarkLogic Server v9 STIG - Ver 2, Rel 2",2024-01-25,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MarkLogic_Server_v9_V2R2_STIG.zip
+"Rev. 4 Sunset - Microsoft Azure SQL Database STIG - Ver 1, Rel 2",2023-07-20,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Azure_SQL_DB_V1R2_STIG.zip
+"Rev. 4 Sunset - Microsoft Edge STIG - Ver 1, Rel 8",2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Edge_V1R8_STIG.zip
+Rev. 4 Sunset - Microsoft Exchange 2019 STIG,2024-01-18,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Exchange_2019_Y24M01_STIG.zip
+Rev. 4 Sunset - Microsoft IIS 10.0 Server STIG,2023-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_IIS_10-0_Y23M10_STIG.zip
+"Rev. 4 Sunset - Microsoft Office 365 ProPlus STIG - Ver 2, Rel 12",2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Office_365_ProPlus_V2R12_STIG.zip
+Rev. 4 Sunset - Microsoft SQL Server 2016 STIG,2024-04-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_SQL_Server_2016_Y24M04_STIG.zip
+"Rev. 4 Sunset - Microsoft Windows 11 STIG - Ver 1, Rel 6",2024-05-02,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_11_V1R6_STIG.zip
+"Rev. 4 Sunset - Microsoft Windows PAW STIG - Ver 2, Rel 3",2023-10-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_PAW_V2R3_STIG.zip
+"Rev. 4 Sunset - Microsoft Windows Server 2019 STIG - Ver 2, Rel 9",2024-05-02,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Server_2019_V2R9_STIG.zip
+"Rev. 4 Sunset - Microsoft Windows Server 2022 STIG - Ver 1, Rel 5",2024-05-02,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Server_2022_V1R5_STIG.zip
+"Rev. 4 Sunset - Microsoft Windows Server Domain Name System STIG - Ver 1, Rel 1",2024-01-25,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Server_DNS_V1R1_STIG.zip
+"Rev. 4 Sunset - Mirantis Kubernetes Engine STIG - Ver 1, Rel 1",2024-04-15,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Mirantis_Kubernetes_Engine_V1R1_STIG.zip
+"Rev. 4 Sunset - NetApp ONTAP DSC 9.x STIG - Ver 1, Rel 4",2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_NetApp_ONTAP_DSC_9-x_V1R4_STIG.zip
+"Rev. 4 Sunset - Network Device Management SRG - Ver 4, Rel 3",2023-05-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_NDM_V4R3_SRG.zip
+"Rev. 4 Sunset - Oracle Database 12c STIG - Ver 2, Rel 9",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_Database_12c_V2R9_STIG.zip
+"Rev. 4 Sunset - Oracle Linux 8 STIG - Ver 1, Rel 10",2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_Linux_8_V1R10_STIG.zip
+"Rev. 4 Sunset - Oracle MySQL 8.0 STIG - Ver 1, Rel 5",2024-01-25,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_MySQL_8-0_V1R5_STIG.zip
+"Rev. 4 Sunset - Palo Alto Networks Prisma Cloud Compute STIG - Ver 1, Rel 3",2023-07-20,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_PAN_Prisma_Cloud_Compute_V1R3_STIG.zip
+Rev. 4 Sunset - Palo Alto Networks STIG,2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_PAN_Y24M01_STIG.zip
+"Rev. 4 Sunset - Rancher Government Solutions Multi-Cluster Manager STIG - Ver 1, Rel 3",2023-07-20,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RGS_MCM_V1R3_STIG.zip
+"Rev. 4 Sunset - Rancher Government Solutions RKE2 STIG - Ver 1, Rel 5",2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RGS_RKE2_V1R5_STIG.zip
+Rev. 4 Sunset - Red Hat Ansible Automation Controller STIG,2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RH_Ansible_Automation_Controller_Y24M04_STIG.zip
+"Rev. 4 Sunset - Red Hat Enterprise Linux 9 STIG - Ver 1, Rel 3",2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RHEL_9_V1R3_STIG.zip
+"Rev. 4 Sunset - Red Hat OpenShift Container Platform 4.12 STIG - Ver 1, Rel 1",2023-09-08,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RH_OpenShift_Container_Platform_4-12_V1R1_STIG.zip
+"Rev. 4 Sunset - Redis Enterprise 6.x STIG - Ver 1, Rel 3",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Redis_Enterprise_6-x_V1R3_STIG.zip
+"Rev. 4 Sunset - Riverbed NetProfiler STIG - Ver 1, Rel 1",2023-02-14,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RB_NetProfiler_V1R1_STIG.zip
+"Rev. 4 Sunset - Router SRG - Ver 4, Rel 3",2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Router_V4R3_SRG.zip
+Rev. 4 Sunset - Samsung Android OS 13 with Knox 3.x STIG,2023-01-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SS_Android_OS_13_KPE_3-x_Y23M01_STIG.zip
+Rev. 4 Sunset - Samsung Android OS 14 with Knox 3.x STIG,2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SS_Android_OS_14_KPE_3-x_Y24M04_STIG.zip
+"Rev. 4 Sunset - SDN Controller SRG - Ver 1, Rel 2",2020-04-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SDN_Controller_V1R2_SRG.zip
+"Rev. 4 Sunset - Solaris 11 SPARC STIG - Ver 2, Rel 10",2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SOL_11_SPARC_V2R10_STIG.zip
+"Rev. 4 Sunset - Solaris 11 x86 STIG - Ver 2, Rel 10",2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SOL_11_x86_V2R10_STIG.zip
+"Rev. 4 Sunset - Splunk Enterprise 7.x for Windows STIG - Ver 2, Rel 4",2023-07-20,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Splunk_Enterprise_7-x_for_Windows_V2R4_STIG.zip
+"Rev. 4 Sunset - Splunk Enterprise 8.x for Linux STIG - Ver 1, Rel 5",2023-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Splunk_Enterprise_8-x_for-Linux_V1R5_STIG.zip
+"Rev. 4 Sunset - SUSE Linux Enterprise Server 15 STIG - Ver 1, Rel 13",2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SLES_15_V1R13_STIG.zip
+"Rev. 4 Sunset - Tanium 7.x STIG - Ver 1, Rel 2",2022-08-25,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Tanium_7-x_V1R2_STIG.zip
+"Rev. 4 Sunset - Tanium 7.x TanOS STIG - Ver 1, Rel 1",2022-11-29,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Tanium_7-x_TanOS_V1R1_STIG.zip
+"Rev. 4 Sunset - Trellix Application Control 8.x STIG - Ver 2, Rel 2",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Trellix_Application_Control_8-x_V2R2_STIG.zip
+Rev. 4 Sunset - Trend Micro TippingPoint STIG,2022-07-27,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_TM_TippingPoint_Y22M07_STIG.zip
+"Rev. 4 Sunset - Tri-Lab Operating System Stack (TOSS) 4 STIG - Ver 1, Rel 3",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_TOSS_4_V1R3_STIG.zip
+Rev. 4 Sunset - Unified Endpoint Management Server SRG,2023-04-24,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_UEM_Y23M04_SRG.zip
+"Rev. 4 Sunset - Virtual Machine Manager SRG - Ver 1, Rel 3",2023-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Virtual_Machine_Manager_V1R3_SRG.zip
+"Rev. 4 Sunset - Virtual Private Network (VPN) SRG - Ver 2, Rel 6",2024-04-11,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_VPN_V2R6_SRG.zip
+"Rev. 4 Sunset - Web Server SRG - Ver 3, Rel 3",2024-04-11,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Web_Server_V3R3_SRG.zip
+"Riverbed NetProfiler STIG - Ver 2, Rel 1",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RB_NetProfiler_V2R1_STIG.zip
+"Router SRG - Ver 5, Rel 1",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Router_V5R1_SRG.zip
+Samsung Android 14 BYOAD STIG,2024-03-13,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SS_Android_14_BYOAD_Y24M03_STIG.zip
+Samsung Android 15 BYOAD STIG,2025-05-09,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SS_Android_15_BYOAD_Y25M04_STIG.zip
+Samsung Android OS 13 with Knox 3.x STIG,2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SS_Android_OS_13_KPE_3-x_Y25M01_STIG.zip
+Samsung Android OS 14 with Knox 3.x STIG,2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SS_Android_OS_14_KPE_3-x_Y25M01_STIG.zip
+Samsung Android OS 15 with Knox 3.x STIG,2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SS_Android_15_KPE_3-x_Y25M01_STIG.zip
+"Samsung SDS EMM STIG - Ver 1, Rel 3",2022-07-27,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SS_SDS_EMM_V1R3_STIG.zip
+"SDN Controller SRG - Ver 2, Rel 1",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SDN_Controller_V2R1_SRG.zip
+SEL-2740S STIG Ver 1 Rel 1,2019-06-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SEL-2740S_V1R1_STIG.zip
+"SLES V11 for System z STIG - Ver 1, Rel 12",2019-03-09,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SLES_V11_for_System_z_V1R12_STIG.zip
+Software-Defined Networking (SDN) Using Network Virtualization (NV) STIG Release Memo,2019-03-11,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_SDN_Using_Network_Virtualization_STIG_V1_Release_Memo.pdf
+Software-Defined Networking (SDN) Using Network Virtualization (NV) STIG Ver 1,2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SDN_NV_V1R1_STIG.zip
+"Solaris 11 SPARC STIG - Ver 3, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SOL_11_SPARC_V3R3_STIG.zip
+"Solaris 11 SPARC STIG Benchmark - Ver 3, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SOL_11_SPARC_V3R3_STIG_SCAP_1-3_Benchmark.zip
+"Solaris 11 x86 STIG - Ver 3, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SOL_11_x86_V3R3_STIG.zip
+"Solaris 11 x86 STIG Benchmark - Ver 3, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SOL_11_X86_V3R3_STIG_SCAP_1-3_Benchmark.zip
+"SPEC Innovations Innoslate 4.x STIG - Ver 1, Rel 1",2022-09-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SPEC_Innovations_Innoslate_4-x_V1R1_STIG.zip
+"Splunk Enterprise 7.x for Windows STIG - Ver 3, Rel 1",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Splunk_Enterprise_7-x_for_Windows_V3R1_STIG.zip
+"Splunk Enterprise 8.x for Linux STIG - Ver 2, Rel 2",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Splunk_Enterprise_8-x_for_Linux_V2R2_STIG.zip
+STIG Sorted by STIG ID,2015-03-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/xsl/STIG_unclass-stigid.xsl
+STIG Sorted by Vulnerability ID,2015-03-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/xsl/STIG_unclass-vulid.xsl
+STIG Viewer 2.18,2024-08-12,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_STIGViewer_2-18.zip
+STIG Viewer 2.18 Hashes,2024-08-12,https://dl.dod.cyber.mil/wp-content/uploads/stigs/txt/U_STIGViewer_2-18_Hashes.txt
+STIG Viewer 2.18-Linux,2024-08-12,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_STIGViewer_2-18_Linux.zip
+STIG Viewer 2.18-Win64,2024-08-12,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_STIGViewer_2-18_Win64.zip
+STIG Viewer 2.18-Win64 msi,2024-08-12,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_STIGViewer_2-18_Win64_msi.zip
+Stig Viewer 3 CKLB JSON Schema,2024-01-10,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/SV3_CKLB_1_0_JSON_SCHEMA.zip
+STIG Viewer 3.5.1 Hashes,2025-03-27,https://dl.dod.cyber.mil/wp-content/uploads/stigs/txt/U_STIGViewer_3-5-1_Hashes.txt
+STIG Viewer 3.5.1-Linux,2025-03-27,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_STIGViewer-linux_x64-3-5-1.zip
+STIG Viewer 3.5.1-Win64,2025-03-27,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_STIGViewer-win32_x64-3-5-1.zip
+STIG Viewer 3.5.1-Win64 msi,2025-03-27,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_STIGViewer-win32_x64-3-5-1_msi.zip
+"STIG Viewer 3.x User Guide - Ver 1, Rel 5",2025-02-19,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_STIG_Viewer_3-x_User_Guide_V1R5.pdf
+Sunset - A10 Networks ADC STIG,2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_A10_Networks_ADC_Y24M07_STIG.zip
+"Sunset - Apache 2.2 STIG UNIX - Ver 1, Rel 11",2019-05-13,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apache_2-2_UNIX_V1R11_STIG.zip
+"Sunset - Apache 2.2 STIG Windows - Ver 1, Rel 13​",2019-05-13,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apache_2-2_WIN_V1R13_STIG.zip
+"Sunset - Apple iOS/iPadOS 15 - Ver 1, Rel 4",2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_iOS-iPadOS_15_V1R4_STIG.zip
+"Sunset - Apple macOS 12 STIG - Ver 1, Rel 9",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_macOS_12_V1R9_STIG.zip
+"Sunset - Apple macOS 13 (Ventura) STIG - Ver 1, Rel 5",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_macOS_13_V1R5_STIG.zip
+Sunset - Arista MultiLayer Switch DCS 7000 Series STIG,2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Arista_MLS_DCS-7000_Series_Y24M07_STIG.zip
+Sunset - CA API Gateway STIG,2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CA_API_Gateway_Y24M07_STIG.zip
+"Sunset - Canonical Ubuntu 18.04 LTS STIG - Ver 2, Rel 15",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CAN_Ubuntu_18-04_LTS_V2R15_STIG.zip
+"Sunset - Canonical Ubuntu 18.04 LTS STIG Benchmark - Ver 2, Rel 11",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CAN_Ubuntu_18-04_V2R11_STIG_SCAP_1-2_Benchmark.zip
+"Sunset - Canonical Ubuntu 18.04 LTS STIG Benchmark - Ver 2, Rel 12",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CAN_Ubuntu_18-04_V2R12_STIG_SCAP_1-3_Benchmark.zip
+"Sunset - Canonical Ubuntu 18.04 LTS STIG for Ansible - Ver 2, Rel 13",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CAN_Ubuntu_18-04_LTS_V2R13_STIG_Ansible.zip
+"Sunset - Canonical Ubuntu 20.04 LTS STIG Benchmark - Ver 1, Rel 9",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_CAN_Ubuntu_20-04_LTS_V1R9_STIG_SCAP_1-2_Benchmark.zip
+"Sunset - Cisco IOS-XE Router NDM STIG Benchmark - Ver 1, Rel 7",2023-04-24,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_IOS-XE_Router_NDM_V1R7_STIG_SCAP_1-3_Benchmark.zip
+"Sunset - Cisco IOS-XE Router RTR STIG Benchmark - Ver 1, Rel 3",2023-04-24,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_IOS-XE_Router_RTR_V1R3_STIG_SCAP_1-3_Benchmark.zip
+Sunset - DBN 6300 STIG,2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_DBN-6300_Y24M07_STIG.zip
+"Sunset - Docker Enterprise 2.x Linux/Unix STIG - Ver 2, Rel 2",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Docker_Enterprise_2-x_Linux-Unix_V2R2_STIG.zip
+"Sunset - Docker Enterprise 2.x Linux/Unix STIG for Ansible - Ver 1, Rel 1",2020-06-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Docker_Enterprise_2-x_Linux_Unix_V1R1_STIG_Ansible.zip
+"Sunset - EDB Postgres Advanced Server v11 on Windows STIG - Ver 2, Rel 4",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_EDB_PGS_Advanced_Server_v11_Windows_V2R4_STIG.zip
+"Sunset - EDB Postgres Advanced Server v9.6 STIG - Ver 2, Rel 3",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_EDB_PGS_Advanced_Server_v9-6_V2R3_STIG.zip
+"Sunset - Esri ArcGIS for Server 10.3 STIG - Ver 2, Rel 1",2023-07-20,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_ArcGIS_Server_10-3_V2R1_STIG.zip
+Sunset - F5 BIG-IP STIG,2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_F5_BIG-IP_Y25M01_STIG.zip
+"Sunset - ForeScout CounterACT ALG STIG - Ver 1, Rel 3",2024-08-13,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_ForeScout_CounterACT_ALG_V1R3_STIG.zip
+"Sunset - ForeScout CounterACT NDM STIG - Ver 1, Rel 2",2024-08-13,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_ForeScout_CounterACT_NDM_V1R2_STIG.zip
+Sunset - Honeywell Android 9.x STIG,2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_HW_Android_9-x_Y24M01_STIG.zip
+"Sunset - IBM Aspera Platform 4.2 STIG - Ver 1, Rel 3",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_Aspera_Platform_4-2_V1R3_STIG.zip
+Sunset - IBM MQ Appliance V9-0 STIG,2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_IBM_MQ_Appliance_v9-0_Y24M07_STIG.zip
+Sunset - JIE Core Data Center (CDC) STIG Ver 2 Release Memo,2018-11-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_CDC_STIG_Ver2_memo_signed.pdf
+Sunset - JIE Enterprise Operations Center JIE Management Network (EOC/JMN) STIG Release Memo,2018-11-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_JIE_EOC_JMN_STIG_Ver1_Release_Memo.pdf
+"Sunset - JIE Enterprise Remote Access STIG, Ver 1 Release Memo",2018-11-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_JIE_Enterprise_Remote_Access_STIG_V1_Release_Memo.pdf
+Sunset - JIE Installation Campus Area Network STIG Release Memo,2018-11-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_JIE_ICAN_STIG_Ver1_Release_Memo.pdf
+Sunset - JIE Installation Processing Node (IPN) STIG Ver 2 Release Memo,2018-11-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_IPN_STIG_Ver2_memo_signed.pdf
+Sunset - JIE Network Device STIGs Release Memo,2018-11-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/u_jie_network_device_stigs_release_memo_signed.pdf
+Sunset - JIE Wide Area Network STIG Release Memo​,2018-11-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_JIE_WAN_STIG_Ver1_Release_Memo.pdf
+"Sunset - Kubernetes STIG Benchmark - Ver 1, Rel 3",2023-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Kubernetes_V1R3_STIG_SCAP_1-2_Benchmark.zip
+"Sunset - McAfee Application Control 7.x STIG - Ver 1, Rel 4",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_McAfee_Application_Control_7-x_V1R4_STIG.zip
+"Sunset - Microsoft SCOM STIG - Ver 1, Rel 2",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_SCOM_V1R2_STIG.zip
+"Sunset - Microsoft Windows 10 STIG - Ver 2, Rel 9",2024-05-02,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_10_V2R9_STIG.zip
+"Sunset - Microsoft Windows 2012 Server Domain Name System STIG - Ver 2, Rel 7",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_2012_Server_DNS_V2R7_STIG.zip
+"Sunset - Microsoft Windows Server 2016 STIG - Ver 2, Rel 10",2025-01-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Server_2016_V2R10_STIG.zip
+"Sunset - Microsoft Windows Server 2016 STIG Benchmark - Ver 2, Rel 8",2025-01-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Server_2016_V2R8_STIG_SCAP_1-3_Benchmark.zip
+"Sunset - Microsoft Windows Server 2016 STIG for Chef - Ver 1, Rel 3",2025-01-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Server_2016_V1R3_STIG_Chef.zip
+Sunset - Mobile Device Connections,2019-03-11,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/Mobility_Conections.pdf
+"Sunset - MongoDB 3.x STIG - Ver 2, Rel 2",2024-01-25,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MDB_Enterprise_Advanced_3-x_V2R2_STIG.zip
+"Sunset - MongoDB 3.x STIG - Ver 2, Rel 3",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MDB_Enterprise_Advanced_3-x_V2R3_STIG.zip
+"Sunset - MongoDB 4.x STIG - Ver 1, Rel 3",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MDB_Enterprise_Advanced_4-x_V1R3_STIG.zip
+"Sunset - MongoDB 4.x STIG - Ver 1, Rel 4",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MDB_Enterprise_Advanced_4-x_V1R4_STIG.zip
+Sunset - MS SQL Server 2014 STIG,2024-08-13,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_SQL_Server_2014_Y24M07_STIG.zip
+"Sunset - Multifunction Device and Network Printers STIG - Ver 2, Rel 15",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Multifunction_Device_and_Network_Printers_V2R15_STIG.zip
+Sunset - Nutanix AOS 5.20.x STIG,2024-08-13,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Nutanix_AOS_5-20-x_Y24M07_STIG.zip
+"Sunset - Oracle Database 11.2g STIG - Ver 2, Rel 5",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_Database_11-2g_V2R5_STIG.zip
+"Sunset - Oracle HTTP Server 12.1.3 STIG - Ver 2, Rel 3",2025-02-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_HTTP_Server_12-1-3_V2R3_STIG.zip
+"Sunset - Oracle Linux 8 STIG Benchmark - Ver 1, Rel 8",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_Linux_8_V1R8_STIG_SCAP_1-2_Benchmark.zip
+"Sunset - Oracle WebLogic Server 12c STIG - Ver 2, Rel 2",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Oracle_WebLogic_Server_12c_V2R2_STIG.zip
+"Sunset - PostgreSQL 9.x STIG - Ver 2, Rel 5",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_PGS_SQL_9-x_V2R5_STIG.zip
+"Sunset - Red Hat Enterprise Linux 7 STIG - Ver 3, Rel 15",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RHEL_7_V3R15_STIG.zip
+"Sunset - Red Hat Enterprise Linux 7 STIG Benchmark - Ver 3, Rel 15",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RHEL_7_V3R15_STIG_SCAP_1-3_Benchmark.zip
+"Sunset - Red Hat Enterprise Linux 7 STIG for Ansible - Ver 3, Rel 14",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RHEL_7_V3R14_STIG_Ansible.zip
+"Sunset - Red Hat Enterprise Linux 7 STIG for Chef - Ver 3, Rel 8",2022-07-27,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RHEL_7_V3R8_STIG_Chef.zip
+"Sunset - Red Hat Enterprise Linux 8 STIG Benchmark - Ver 1, Rel 12",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RHEL_8_V1R12_STIG_SCAP_1-2_Benchmark.zip
+"Sunset - Red Hat Enterprise Linux 9 Benchmark - Ver 1, Rel 1",2024-02-21,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RHEL_9_V1R1_STIG_SCAP_1-3_Benchmark.zip
+Sunset - Riverbed Steelhead CX v8 STIG,2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Riverbed_SteelHead_CX_v8_Y24M07_STIG.zip
+"Sunset - Solaris 11 SPARC STIG Benchmark - Ver 2, Rel 4",2023-04-24,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SOL_11_SPARC_V2R4_STIG_SCAP_1-2_Benchmark.zip
+"Sunset - Storage Area Network STIG - Ver 2, Rel 5",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Storage_Area_Network_V2R5_STIG.zip
+"Sunset - SUSE Linux Enterprise Server 15 STIG Benchmark - Ver 1, Rel 6",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SLES_15_V1R6_STIG_SCAP_1-2_Benchmark.zip
+"Sunset - Tanium 7.0 STIG - Ver 2, Rel 1",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Tanium_7-0_V2R1_STIG.zip
+"Sunset - Tanium 7.3 STIG - Ver 2, Rel 3",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Tanium_7-3_V2R3_STIG.zip
+"Sunset - TOSS 4 STIG Benchmark - Ver 1, Rel 3",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_TOSS_4_V1R3_STIG_SCAP_1-2_Benchmark.zip
+"Sunset - Trend Micro Deep Security 9.x STIG - Ver 2, Rel 1",2024-01-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Trend_Micro_Deep_Security_9-x_V2R1_STIG.zip
+Sunset - VMware Horizon 7.13 STIG,2024-04-22,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_VMW_Horizon_7-13_Y24M04_STIG.zip
+Sunset - VMware vRealize Automation 7.x STIG,2023-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_VMW_vRealize_Automation_7-x_Y23M10_STIG.zip
+"Sunset - VMware vRealize Operations Manager Cassandra STIG - Ver 1, Rel 2",2023-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_VMW_vRealize_Ops_Mgr_Cassandra_V1R2_STIG.zip
+Sunset - VMware vRealize Ops 6.x STIG,2023-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_VMW_vRealize_Ops_6-x_Y23M10_STIG.zip
+"Sunset - VMware Workspace ONE UEM STIG - Ver 2, Rel 2",2024-07-17,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_VMW_WS1_UEM_V2R2_STIG.zip
+"SUSE Linux Enterprise Micro 5 STIG - Ver 1, Rel 2",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SLEM_5_V1R2_STIG.zip
+"SUSE Linux Enterprise Server 12 STIG - Ver 3, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SLES_12_V3R3_STIG.zip
+"SUSE Linux Enterprise Server 12 STIG Benchmark - Ver 3, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SLES_12_V3R3_STIG_SCAP_1-3_Benchmark.zip
+"SUSE Linux Enterprise Server 15 for Ansible - Ver 2, Rel 5",2025-08-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SLES_15_V2R5_STIG_Ansible.zip
+"SUSE Linux Enterprise Server 15 STIG - Ver 2, Rel 5",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SLES_15_V2R5_STIG.zip
+"SUSE Linux Enterprise Server 15 STIG SCAP Benchmark - Ver 2, Rel 5",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SLES_15_V2R5_STIG_SCAP_1-3_Benchmark.zip
+Symantec ProxySG STIG,2020-04-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SYM_ProxySG_Y20M04_STIG.zip
+"Tanium 7.x STIG - Ver 2, Rel 2",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Tanium_7-x_V2R2_STIG.zip
+Tanium 7.x TanOS STIG,2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Tanium_7-x_TanOS_Y25M04_STIG.zip
+"Traditional Security STIG Checklist - Ver 2, Rel 6",2024-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Traditional_Security_Checklist_V2R6.zip
+"Trellix Application Control 8.x STIG - Ver 3, Rel 2",2025-08-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Trellix_Application_Control_8-x_V3R2_STIG.zip
+Trend MicroTippingPoint STIG,2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_TM_TippingPoint_Y25M04_STIG.zip
+"Tri-Lab Operating System Stack (TOSS) 4 STIG - Ver 2, Rel 2",2025-08-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_TOSS_4_V2R2_STIG.zip
+"Tri-Lab Operating System Stack (TOSS) 4 STIG Benchmark - Ver 2, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_TOSS_4_V2R3_STIG_SCAP_1-3_Benchmark.zip
+Unified Endpoint Management Server SRG,2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_UEM_Y25M01_SRG.zip
+Vendor STIG Acronym List,2020-01-16,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_Vendor_STIG_Acronym_List_V1R1.pdf
+Vendor STIG Intent Form,2019-10-30,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_Vendor_STIG_Intent_Form.pdf
+"Virtual Machine Manager SRG - Ver 2, Rel 2",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Virtual_Machine_Manager_V2R2_SRG.zip
+"Virtual Private Network (VPN) SRG - Ver 3, Rel 3",2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_VPN_V3R3_SRG.zip
+VMware NSX 4.x STIG,2025-01-28,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_VMW_NSX_4-x_Y25M01_STIG.zip
+"VMware NSX Distributed Logical Router STIG, Ver 1",2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_VMware_NSX_Distributed_Logical_Router_V1R1_STIG.zip
+"VMware NSX Manager STIG, Ver 1",2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_VMware_NSX_Manager_V1R1_STIG.zip
+"VMware NSX STIG Overview, Ver 1",2018-12-01,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_VMware_NSX_V1R1_Overview.zip
+"VMware NSX STIG, Ver 1 Release Memo",2019-03-11,https://dl.dod.cyber.mil/wp-content/uploads/stigs/pdf/U_VMware-NSX_STIG_V1_Memo_signed.pdf
+VMware NSX-T Data Center STIG,2023-07-20,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_VMW_NSX-T_Y23M07_STIG.zip
+VMware vSphere 7.0 STIG,2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_VMW_vSphere_7-0_Y25M04_STIG.zip
+VMware vSphere 8.0 STIG,2025-08-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_VMW_vSphere_8-0_Y25M07_STIG.zip
+"Web Server SRG - Ver 4, Rel 3",2025-04-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Web_Server_V4R3_SRG.zip
+"Windows Server 2022 STIG with Ansible - Ver 1, Rel 1",2023-02-08,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_Server_2022_V1R1_STIG_Ansible.zip
+"Xylok Security Suite 20.x STIG - Ver 1, Rel 1",2025-01-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Xylok_Security_Suite_20-x_V1R1_STIG.zip
+z/OS ACF2 Products,2025-08-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_zOS_ACF2_Y25M07_Products.zip
+z/OS RACF Products,2025-08-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_zOS_RACF_Y25M07_Products.zip
+z/OS SRR Scripts,2025-08-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_zOS_Y25M07_SRR.zip
+z/OS TSS Products,2025-08-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_zOS_TSS_Y25M07_Products.zip
+"Zebra Android 11 COBO STIG - Ver 1, Rel 3",2023-10-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Zebra_Android_11_COBO_V1R3_STIG.zip
+Zebra Android 13 STIG,2024-12-23,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Zebra_Android_13_Y24M12_STIG.zip
+RUCKUS ICX STIG,2025-08-06,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_RUCKUS_ICX_Y25M05_STIG.zip
+"Tanium 7.x STIG - Ver 2, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Tanium_7-x_V2R3_STIG.zip
+"Sunset - Splunk Enterprise 8.x for Linux STIG - Ver 2, Rel 3",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Splunk_Enterprise_8-x_for+Linux_V2R3_STIG.zip
+"Sunset - Splunk Enterprise 7.x for Windows STIG - Ver 3, Rel 2",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Splunk_Enterprise_7-x_for_Windows_V3R2_STIG.zip
+"Sunset - Microsoft OneDrive STIG - Ver 2, Rel 4",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_OneDrive_V2R4_STIG.zip
+"Microsoft Internet Explorer 11 STIG Benchmark - Ver 2, Rel 7",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_IE11_V2R7_STIG_SCAP_1-3_Benchmark.zip
+Sunset - Citrix XenDesktop 7.x STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Citrix_XenDesktop_7-x_Y25M07_STIG.zip
+Sunset - Citrix Virtual Apps and Desktops (VAD) 7.x STIG,2025-08-07,https://s3.us-gov-west-1.amazonaws.com/dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Citrix_VAD_7-x_Y25M07_STIG.zip
+Sunset - Apple iOS/iPadOS 16 BYOAD STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_iOS-iPadOS_16_BYOAD_Y25M07_STIG.zip
+"Sunset - Apple iOS/iPadOS 16 STIG - Ver 2, Rel 2",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_iOS-iPadOS_16_V2R2_STIG.zip
+Sunset - Apple iOS/iPadOS 17 BYOAD STIG,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_iOS-iPadOS_17_BYOAD_Y25M07_STIG.zip
+"Sunset - Apple iOS/iPadOS 17 STIG - Ver 2, Rel 2",2025-08-07,https://s3.us-gov-west-1.amazonaws.com/dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_iOS-iPadOS_17_V2R2_STIG.zip
+Microsoft Defender for Endpoint STIG V1,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Defender_Endpoint_V1R1_STIG.zip
+SCC 5.11 RPM GPG key,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/RPM-GPG-KEY-SCC-5.11
+SCC 5.11 UNIX Remote Scanning Plugin,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/SCC_5.11_UNIX_Remote_Scanning_Plugin.scc
+SCC 5.11 RHEL 7/Oracle Linux 7/SLES12/SLES 15 x86 64,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/scc-5.11_rhel7_sles12-15_oracle-linux7_x86_64_bundle.zip
+SCC 5.11 RHEL 8/Oracle Linux 8 Aarch64,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/scc-5.11_rhel8_oracle-linux8_aarch64_bundle.zip
+SCC 5.11 RHEL 8/Oracle Linux 8 x86 64,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/scc-5.11_rhel8_oracle-linux8_x86_64_bundle.zip
+SCC 5.11 RHEL 9/Oracle Linux 9 x86 64,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/scc-5.11_rhel9_oracle-linux9_x86_64_bundle.zip
+SCC 5.11 Solaris 11 i386,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/scc-5.11_solaris11_i386_bundle.zip
+SCC 5.11 Solaris 11 SPARC,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/scc-5.11_solaris11_sparc_bundle.zip
+SCC 5.11 Ubuntu 18/20 AMD64,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/scc-5.11_ubuntu18_ubuntu20_amd64_bundle.zip
+SCC 5.11 Ubuntu 20/Raspios-bulleye Aarch64,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/scc-5.11_ubuntu20_raspios-bullseye_arm64_bundle.zip
+SCC 5.11 Ubuntu 22 AMD64,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/scc-5.11_ubuntu22_amd64_bundle.zip
+SCC 5.11 Windows,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/scc-5.11_Windows_bundle.zip
+SCC 5.11 Checksums File,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/txt/SCC_5.11_Checksums.txt
+SCC 5.11 Readme,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/txt/SCC_5.11_Readme.txt
+SCC 5.11 Release Notes,2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/txt/SCC_5.11_ReleaseNotes.txt
+"Arctic Wolf CylanceON-PREM - Ver 1, Rel 1",2025-08-07,https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_AW_CylanceON-PREM_V1R1_STIG.zip
+Cisco ACI STIG,2025-08-07,https://s3.us-gov-west-1.amazonaws.com/dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Cisco_ACI_Y25M05_STIG.zip
